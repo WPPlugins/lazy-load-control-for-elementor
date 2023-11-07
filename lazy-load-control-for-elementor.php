@@ -3,10 +3,12 @@
 Plugin Name: Lazy Load Control For Elementor
 Description: Remove the Lazy Load attribute from specific images in Elementor.
 Author: Jose Mortellaro
-Author URI: https://jjosemortellaro.com
+Author URI: https://josemortellaro.com
 Domain Path: /languages/
 Text Domain: lazy-load-control-for-elementor
-Version: 0.0.1
+Version: 0.0.2
+Elementor tested up to: 3.11.5
+Elementor Pro tested up to: 3.11.6
 */
 /*  This program is free software; you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
