@@ -6,9 +6,9 @@ Author: Jose Mortellaro
 Author URI: https://josemortellaro.com
 Domain Path: /languages/
 Text Domain: lazy-load-control-for-elementor
-Version: 0.0.2
-Elementor tested up to: 3.11.5
-Elementor Pro tested up to: 3.11.6
+Version: 0.0.3
+Elementor tested up to: 3.18.5
+Requires Plugins: elementor
 */
 /*  This program is free software; you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
@@ -45,9 +45,16 @@ add_action( 'elementor/element/image/section_image/before_section_end', function
 add_action( 'elementor/widget/render_content', function( $content, $widget ){
   if( $widget->get_name() === 'image' ){
     $settings = $widget->get_settings();
-    if( isset( $settings['eos_image_lazy_loading'] ) && 'no_lazy' === sanitize_text_field( $settings['eos_image_lazy_loading'] ) ){
-      $content = str_replace( ' loading="lazy"','',$content );
-    }
+	$content = str_replace( ' loading="lazy"','',$content );
+	if( ! isset( $settings['eos_image_lazy_loading'] ) || 'lazy' === sanitize_text_field( $settings['eos_image_lazy_loading'] ) ) {
+		$content = str_replace(
+			array(
+				'<img'
+			),
+			array(
+				'<img loading="lazy"'
+			), $content );
+	}
   }
   return $content;
 }, 10, 2 );
