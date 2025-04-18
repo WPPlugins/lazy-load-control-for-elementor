@@ -3,9 +3,9 @@
 Contributors:      giuse
 Donate link: https://www.buymeacoffee.com/josem
 Requires at least: 4.6
-Tested up to:      6.7
+Tested up to: 6.8
 Requires PHP:      7.2
-Stable tag:        1.1.0
+Stable tag:        1.1.1
 License:           GPLv2 or later
 License URI:       https://www.gnu.org/licenses/gpl-2.0.html
 Tags:              speed optimization, performance, LCP, Largest Contentful Paint
@@ -53,6 +53,9 @@ For any question or if something doesn't work, don't hesitate to open a thread o
 
 == Changelog ==
 
+
+= 1.1.1 =
+* Checked: Elementor 3.27.6
 
 = 1.1.0 =
 * Checked: WordPress 6.7
