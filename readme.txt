@@ -2,7 +2,7 @@
 
 Contributors:      giuse
 Requires at least: 4.6
-Tested up to: 7.2
+Tested up to:      6.8
 Requires PHP:      7.2
 Stable tag:        1.1.3
 License:           GPLv2 or later
@@ -41,15 +41,10 @@ For speed optimization, integration support, or consulting, feel free to get in 
 
 
 
-== Backend Speed Optimization ==
-
-I help fix slow dashboards by optimizing queries and backend workload.
-Read <a href="https://josemortellaro.com/backend-speed-optimization/">Backend Speed Optimization Service</a> for more information.
-
-
-
 == Changelog ==
 
+= 1.1.3 =
+* Checked: Tested Elementor 3.33.1
 
 = 1.1.2 =
 * Fix: Teste Elementor 3.29.2
